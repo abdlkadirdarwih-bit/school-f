@@ -116,33 +116,12 @@ align-items: center;
 
 
 .phoneemailaddresssch {
-  /* display: flex; */
-  /* justify-content: center;
-  align-items: center; */
-  /* flex-wrap: wrap; */
-  /* يخليهم ينزلوا تحت بعض إذا ما في مساحة */
-  /* width: 600px; */
-/* text-align:left ; */
-  /* gap: 50px; */
-  /* padding-top: 40px; */
-  /* margin-left: 600px; */
-  /* text-align: center; */
+  
 line-height: 1.6;
-  /* width: 400px; */
-  /* height: 250px; */
-  /* color: rgba(58, 226, 16, 0.849); */
-  /* margin-left: 100px; */
-  /* background-color: #0aad4f; */
+ 
 }
 
-/* .folow-sch { 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding-top: 15px;
-  text-align: center;
-  margin-right: 170px;
-} */
+
 
 
 .homeabout-footer-homesch {
@@ -334,10 +313,10 @@ background-color: #8dc720;
 
 
 
-
+/* 
 .contacts-message{
   
-}
+} */
 
 /* 
 .contacts-title {

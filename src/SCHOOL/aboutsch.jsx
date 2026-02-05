@@ -3,71 +3,7 @@
 
 
 
-
-
-
-import { useState } from 'react';
-
-// import {FaWhatsapp,FaShoppingCart,FaMotorcycle  } from 'react-icons/fa'
-import {
-  FiInstagram, FiMapPin, FiSearch, FiMail, FiPhone, FiEye, FiTrash, FiHelpCircle, FiUsers,
-  FiFlag, FiHome
-} from "react-icons/fi";
-import { Link } from 'react-router-dom';
-import { useNavigate } from 'react-router-dom';
-
-// import { useState } from 'react';
-// import {Link} from "react-router-dom";
-// //fetch or axios to send data to the backend
-// import axios from 'axios';
-// import { useNavigate } from "react-router-dom";
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-function Section1({ imageId, title, text }) {
-  return (
-    // <section className="profile">
-
-    // <div className="profile-card">
-    <section >
-
-      {/* <img 
-        src={productImage } 
-        alt={productName} 
-        className="avatar3"
-      /> */}
-      {/* {console.log(" Image URL:", imageId)} */}
-
-
-      <div >
-
-        <div className='title-sec1-about'>{title}</div>
-        {/* <h1 className='title-sec1-event '>{title}</h1> */}
-        {/* <div </br> className='lost' style={{ whiteSpace: "pre-line" }}>{lost.split("</br>").join("\n")}</div> */}
-        <div className="text-sec1-about" style={{ whiteSpace: "pre-line" }}>{text.split("</br>").join("\n")} </div>
-
-        {/* <p className="text-sec1-event" style={{ whiteSpace: "pre-line" }}>{text.split("</br>").join("\n")} </p> */}
-
-      </div>
-    </section>
-
-  );
-}
-
-
-
-function Section2({ imageId, title, text, description }) {
+function Section2({  title, text, description }) {
   return (
     // <section className="profile">
 
@@ -87,9 +23,6 @@ function Section2({ imageId, title, text, description }) {
         </div>
         <div className='title-description-about'>
 
-          {/* <div className='title-sec2-about '>{title} */}
-          {/* <h1>{title}</h1> */}
-          {/* </div> */}
           <h1>{title} </h1>
           {/* <p className="description-sec2-event ">{description} </p> */}
           <p style={{ whiteSpace: "pre-line" }}>{description.split("</br>").join("\n")} </p>
@@ -159,7 +92,6 @@ function Section4({ imageId, title, name, description }) {
         <h1>  {title}</h1>
         <h2>  {name}</h2>
 
-        {/* <h2></h2> */}
         {/* <h1 className='title-sec3-about '>{title}</h1> */}
         {/* <p className="description-sec2-about ">{description} </p> */}
         <p style={{ whiteSpace: "pre-line" }}>{description.split("</br>").join("\n")}</p>
@@ -189,24 +121,7 @@ export default function Aboutsch() {
         </div>
       </div>
 
-      {/* <div className="title-talab2"><h1 >أطلب منتجك</h1></div> */}
-
-      {/* <div className='sect1aboutpar'>
-
-      <div className="sect1about">
-
-        <Section1
-          title="أطلب منتجك"
-           text='  هل تبحث عن منتج لم تجده في قائمتنا؟ </br>نحن هنا لتلبية احتياجاتك ! </br>  إذا كنت بحاجة إلى اي منتج غير متوفر حاليًاعلى موقعنا'
-
-       />
-      </div>
-      </div> */}
-
-
-
       <div className="sect2about">
-        {/* <div className="title-talab2"><h1 >أطلب منتجك</h1></div> */}
 
         <Section2
           // imageId: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu5DoqF7PBa-MgldlEW-VUYgs9-rE86Za3SQ&s"
@@ -215,15 +130,12 @@ export default function Aboutsch() {
           title="متى بدأت؟"
           description="مؤسسة تربوية تعليمية، لا تتوخى الربح، مرخص لها من السلطة اللبنانية، بموجب قانون رقم 6384 تاريخ 23\2\1995 
   وقد بدأ العمل  التدريسي في المدرسة في 1\10\1993، بعد أن تمكن مؤسس المدرسة وصاحبها الإستاذ عبدالله بدرالدين زكريا من تأمين العقار اللازم للبناء، وإعداد الملف القانوني للترخيص في أواخر العام 1992، وبدأ العمل في البناء، مع بدايات العام 1993 بتمويل خاص منه أيضا"
-        // bbb={item.bbb}
-
         // imageId={item.imageId}
         // title={item.title}
         // price={item.price}
         //  {...item}
-
         />
-        {/* <button className='buttontalab2'>          أطلب الان</button> */}
+        {/* <button className='buttontalab2'>أطلب الان</button> */}
 
       </div>
 
@@ -232,7 +144,6 @@ export default function Aboutsch() {
 
 
       <div className="sect3about">
-        {/* <div className="title-talab2"><h1 >أطلب منتجك</h1></div> */}
 
         <Section3
           // imageId: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu5DoqF7PBa-MgldlEW-VUYgs9-rE86Za3SQ&s"

@@ -148,10 +148,9 @@
   /* width: 300px; */
   /* background-color: rgb(55, 168, 11); */
 }
-.img-container {
-  /* flex: 1;  */
-  /* image takes 2/3 of space */
-}
+/* .img-container {
+ 
+} */
 
 .img1-about-sec2-sch {
     /* width: 100%; */
@@ -234,17 +233,9 @@
     /* background-color: rgb(55, 168, 11); */
   }
 
-  .description-sec2-about {
-    /* width: 100px; */
-    /* text-align: right; */
-    /* font-size: 18px; */
-    /* font-weight: 500; */
-    /* padding: 10px 50px 0px 0px; */
-    /* color: black; */
-    /* padding-right: 80px; */
-
-    /* margin-bottom: 10px; */
-  }
+  /* .description-sec2-about {
+    
+  } */
    .title-description-about h1{
     padding: 0 25px;
   }

@@ -1,78 +1,15 @@
 
 
 
-
-
-
-
-
-
-
-
-
 import { useState } from 'react';
 
 // import {FaWhatsapp,FaShoppingCart,FaMotorcycle  } from 'react-icons/fa'
-import {
-    FiInstagram, FiMapPin, FiSearch, FiMail, FiPhone, FiEye, FiTrash, FiHelpCircle, FiUsers,
-    FiFlag, FiHome
-} from "react-icons/fi";
-import { Link } from 'react-router-dom';
+import {FiMapPin, FiSearch, FiMail, FiPhone,} from "react-icons/fi";
 import { useNavigate } from 'react-router-dom';
 
-// import { useState } from 'react';
-// import {Link} from "react-router-dom";
 // //fetch or axios to send data to the backend
 import axios from 'axios';
 // import { useNavigate } from "react-router-dom";
-
-
-function Section1({ imageId, title, text }) {
-    return (
-
-        <section>
-
-            <div className='img1-title-description-home'>
-
-                {/* {console.log(" Image URL:", imageId)} */}
-                <div>
-                    <img
-                        className="img1-home-sec1-sch"
-                        // src={imageId + '.jpg'} 
-                        // src={imageId}
-                        src={'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQF8UhOkTG9alEkYKkzPfnlHawXQRXK15XUQ&s'}
-                        alt='productName'
-                    />
-                </div>
-                <div className='title-description-sec1-home'>
-
-                    <div className='title-sec1-home'>{title}
-                        {/* <h1>{title}</h1> */}
-                    </div>
-                    {/* <p className="text-sec2-event ">{text} </p> */}
-                    {/* <p className="description-sec2-event ">{description} </p> */}
-                    <div className="text-sec1-home" style={{ whiteSpace: "pre-line" }}>{text.split("</br>").join("\n")} </div>
-
-                </div>
-            </div>
-
-        </section>
-    );
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -83,7 +20,7 @@ export default function Contactsch() {
     const [phonenumber, setPhonenumber] = useState()
     const [titlename, setTitlename] = useState()
     const [additionalnotes, setAdditionalnotes] = useState()
-    const [errors, setErrors] = useState({});   
+    const [errors, setErrors] = useState({});
     const navigate = useNavigate();
     const backendUrl = import.meta.env.VITE_BACKEND_URL;
     const handleSubmit = (e) => {
@@ -144,18 +81,7 @@ export default function Contactsch() {
                 </div>
 
                 <div className="contact-form-details">
-                    {/* <div class="right-column"> */}
-                    {/* <div className="contact-inform">
-        <div class="contentn">
-            <h1>Contact Us</h1>
-        <p> TopicListing Template includes homepage, listing page , detail page, and contact</p>
-<h2>Contact Information</h2>
-<p>Email: contact@example.com</p>
-<p>Phone:(123) 456-3350</p>
-<p>Adderess:123 Main Street</p>
-
-        </div>
-    </div> */}
+             
                     {/* <!-- contact information --> */}
                     <div className="contact-information">
                         <h4>معلومات الاتصال </h4>
@@ -193,7 +119,7 @@ export default function Contactsch() {
 
                             <div className="form-firstname">
                                 {errors.fullname && <span className="error-text">{errors.fullname}</span>}
-                                      <label>  الاسم الكامل </label>
+                                <label>  الاسم الكامل </label>
                                 <input
                                     className={`fullname ${errors.fullname ? 'error-input' : ''}`}
                                     type="text"
@@ -213,8 +139,8 @@ export default function Contactsch() {
                             </div>
 
                             <div className="form-firstname">
-  {errors.phonenumber && <span className="error-text">{errors.phonenumber}</span>}
-                           <label>رقم الهاتف </label>
+                                {errors.phonenumber && <span className="error-text">{errors.phonenumber}</span>}
+                                <label>رقم الهاتف </label>
                                 <input
                                     className={`phonenumber ${errors.phonenumber ? 'error-input' : ''}`}
                                     type='text'
@@ -231,7 +157,7 @@ export default function Contactsch() {
 
                             </div>
                             <div className="form-firstname">
-                                        <label>البريد الإلكتروني </label>
+                                <label>البريد الإلكتروني </label>
                                 <input
                                     className='titlename'
                                     type="text"
@@ -248,7 +174,7 @@ export default function Contactsch() {
                                 {/* {errors.titlename && <span>{errors.titlename}</span>} */}
                             </div>
                             <div className="form-firstname">
-                              {errors.additionalnotes && <span className="error-text">{errors.additionalnotes}</span>}
+                                {errors.additionalnotes && <span className="error-text">{errors.additionalnotes}</span>}
                                 <label> أدخل رسالتك </label>
                                 <input
                                     className={`addnotes ${errors.additionalnotes ? 'error-input' : ''}`}
@@ -276,6 +202,30 @@ export default function Contactsch() {
         </div>
     )
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
