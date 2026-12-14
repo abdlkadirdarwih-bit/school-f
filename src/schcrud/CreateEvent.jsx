@@ -86,6 +86,7 @@ const compressed = await imageCompression(file, {
     e.preventDefault();
   const backendUrl = import.meta.env.VITE_BACKEND_URL;
 
+  
     axios
       .post(`${backendUrl}/createEventBase64`, {
         mainImage: mainImageBase64,
@@ -101,10 +102,12 @@ const compressed = await imageCompression(file, {
 
 setTimeout(() => {
   navigate("/");
-}, 4500); //
+}, 450); //
       })
-      // .catch((err) => console.error(err));
-    .catch(() => toast.error("Create failed!"));
+      .catch((error) => {
+        console.error("Create event failed:", error.response?.data ?? error.message);
+        toast.error("Create failed!");
+      });
   };
 
 

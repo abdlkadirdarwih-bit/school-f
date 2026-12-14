@@ -1,7 +1,8 @@
 .container-image-about {
   /* background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1fYSfhq_jTMMJVCzFayf_HSyKBMLVAPMrg&s.jpg)no-repeat center center/cover; */
-
-  background: url(https://stateline.org/wp-content/uploads/2023/09/school-start-times.jpg)no-repeat center center/cover;
+/* https://www.gettingsmart.com/wp-content/uploads/2016/07/Modern-School-Building-Feature-Image.jpg */
+  
+    background: url(../assets/image.png)no-repeat center center/cover;
   position: relative;
   width: 100%;
   min-height: 550px;

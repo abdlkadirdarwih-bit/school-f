@@ -11,3 +11,14 @@ createRoot(document.getElementById('root')).render(
     <App />
   </StrictMode>,
 )
+//for used many currency :https://app.exchangerate-api.com/
+
+//approved     موافقة
+//seamless  سلس
+
+
+
+
+
+
+//marafiq-web2.vercel.app

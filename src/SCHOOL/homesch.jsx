@@ -271,10 +271,11 @@ export default function Homesch() {
   }, [backendUrl]);
   return (
 
-
+// https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDwnMnrQ3l2KuEF0Yd6kMOA8pmWRdwmnW_SOE1R7-h1A&s=10
     <div className="page">
 
       <div className="container-image-home">
+        
         <div className="content-home">
           <h2> مدرسة البدر للتربية والتعليم  </h2>
           <p>مؤسسة تربوية تعليمية، لا تتوخى الربح، مرخص لها من السلطة اللبنانية، بموجب قانون رقم 6384 تاريخ 23\2\1995 .</p>

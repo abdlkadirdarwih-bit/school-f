@@ -1,5 +1,7 @@
 // https://chatgpt.com/
-// https://themewagon.com/theme-tag/education-template/
+//https://themewagon.com/theme-tag/education-template/
+//https://preview.themewagon.com/kiddy/index.html?#
+//
 // https://themewagon.github.io/edusite/contact.html
 // https://themewagon.github.io/BabyCare/about.html
 // https://themewagon.github.io/kiddy/
@@ -45,7 +47,11 @@ import "./App.css";
 
 import Navbar from "./Nav/Navb.jsx";
 import "./Nav/Navb.css";
+// import Navbar1 from "./Nav/Navbar1.jsx";
+
 import Footer from "./Footer/footer.jsx";
+// import Hero from "./marfac/Hero.jsx";
+// import MediaCenter from "./marfac/MediaCenter.jsx";
 
 import LoginPage from "./LoginSchool/LoginPage.jsx";
 import "./LoginSchool/LoginPage.css";
@@ -101,10 +107,14 @@ export default function App() {
       <BrowserRouter >
         <div className="homeaboutmoto-menu-homesch">
         </div>
+        {/* <Navbar1/> */}
 
         <Navbar/>
 
         <Routes>
+                  {/* <Route path="/marfac" element={<Hero/>} /> 
+                  <Route path="/center" element={<MediaCenter />} />  */}
+
           {/* <Route path="/homesch" element={<Navbar/>} />  */}
           <Route path="/login" element={<LoginPage />} />
           <Route path="/change-password" element={<ChangePasswordPage />} />
@@ -117,7 +127,6 @@ export default function App() {
 
           <Route path="/eventmoresch" element={<Eventmoresch />} />    {/* */}
           <Route path='/admin' element={<Admin />}></Route>
-//true
           <Route path='/event' element={<Events />} />
           <Route path='/create' element={<CreateEvent />} />
           <Route path='/update/:id' element={<UpdateEvent />} />
